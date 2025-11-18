@@ -1,0 +1,35 @@
+{
+  "name": "digital-space-website",
+  "version": "1.0.0",
+  "description": "Site web vitrine pour DIGITAL SPACE - Transformation Digitale & Innovation",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "nodemon server.js",
+    "build": "echo 'Build completed'",
+    "test": "echo 'No tests specified'"
+  },
+  "keywords": [
+    "tech",
+    "digital",
+    "transformation",
+    "burkina",
+    "faso",
+    "africa",
+    "innovation",
+    "ia",
+    "digitalisation"
+  ],
+  "author": "DIGITAL SPACE SARL",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^4.18.2",
+    "body-parser": "^1.20.2"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.1"
+  },
+  "engines": {
+    "node": ">=14.0.0"
+  }
+}

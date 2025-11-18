@@ -1,0 +1,442 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Produits & Solutions - DIGITAL SPACE</title>
+    <link rel="stylesheet" href="/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <h2>DIGITAL<span>SPACE</span></h2>
+            </div>
+            <div class="nav-toggle" id="navToggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="/">Accueil</a></li>
+                <li><a href="/apropos">À propos</a></li>
+                <li><a href="/services">Services</a></li>
+                <li><a href="/secteurs">Secteurs</a></li>
+                <li><a href="/spaceyaar">SpaceYaar</a></li>
+                <li><a href="/produits" class="active">Produits</a></li>
+                <li><a href="/contact">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <h1>Produits & Solutions</h1>
+            <p>Équipements et technologies de pointe pour votre entreprise</p>
+        </div>
+    </section>
+
+    <!-- Filtres Produits -->
+    <section class="products-filter-section">
+        <div class="container">
+            <div class="products-filter">
+                <button class="filter-btn active" data-filter="all">Tous les produits</button>
+                <button class="filter-btn" data-filter="surveillance">Surveillance</button>
+                <button class="filter-btn" data-filter="access">Contrôle d'accès</button>
+                <button class="filter-btn" data-filter="hardware">Hardware</button>
+                <button class="filter-btn" data-filter="iot">IoT & Robotique</button>
+                <button class="filter-btn" data-filter="reseau">Réseau & Communication</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Grille Produits -->
+    <section class="products-section">
+        <div class="container">
+            <div class="products-grid">
+                <!-- Surveillance Products -->
+                <div class="product-card" data-category="surveillance">
+                    <div class="product-badge">BESTSELLER</div>
+                    <div class="product-image">
+                        <i class="fas fa-video fa-4x"></i>
+                    </div>
+                    <div class="product-info">
+                        <h3>Caméras IP 4K Professionnelles</h3>
+                        <p class="product-category">Vidéosurveillance</p>
+                        <p>Systèmes de surveillance haute résolution avec vision nocturne et détection de mouvement intelligente IA.</p>
+                        <ul class="product-features">
+                            <li><i class="fas fa-check"></i> Résolution 4K UHD</li>
+                            <li><i class="fas fa-check"></i> Vision nocturne IR 30m</li>
+                            <li><i class="fas fa-check"></i> Analyse vidéo IA intégrée</li>
+                            <li><i class="fas fa-check"></i> Protection IP67</li>
+                        </ul>
+                        <div class="product-actions">
+                            <button class="product-btn primary">Demander un devis</button>
+                            <button class="product-btn secondary">Voir spécifications</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-card" data-category="surveillance">
+                    <div class="product-image">
+                        <i class="fas fa-hdd fa-4x"></i>
+                    </div>
+                    <div class="product-info">
+                        <h3>NVR Professionnel 32 Canaux</h3>
+                        <p class="product-category">Enregistrement vidéo</p>
+                        <p>Enregistreurs réseau pour stockage et gestion centralisée de vos flux vidéo avec analyse intelligente.</p>
+                        <ul class="product-features">
+                            <li><i class="fas fa-check"></i> Jusqu'à 32 caméras</li>
+                            <li><i class="fas fa-check"></i> Stockage 8TB extensible</li>
+                            <li><i class="fas fa-check"></i> Accès distant sécurisé</li>
+                            <li><i class="fas fa-check"></i> Analyse comportementale</li>
+                        </ul>
+                        <div class="product-actions">
+                            <button class="product-btn primary">Demander un devis</button>
+                            <button class="product-btn secondary">Voir spécifications</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Contrôle d'Accès -->
+                <div class="product-card" data-category="access">
+                    <div class="product-badge">INNOVANT</div>
+                    <div class="product-image">
+                        <i class="fas fa-fingerprint fa-4x"></i>
+                    </div>
+                    <div class="product-info">
+                        <h3>Terminal Biométrique Multimodal</h3>
+                        <p class="product-category">Contrôle d'accès</p>
+                        <p>Système de contrôle d'accès par empreinte digitale, reconnaissance faciale et code PIN.</p>
+                        <ul class="product-features">
+                            <li><i class="fas fa-check"></i> Reconnaissance faciale 3D</li>
+                            <li><i class="fas fa-check"></i> Empreinte digitale</li>
+                            <li><i class="fas fa-check"></i> Gestion de présence</li>
+                            <li><i class="fas fa-check"></i> Anti-fraude intégré</li>
+                        </ul>
+                        <div class="product-actions">
+                            <button class="product-btn primary">Demander un devis</button>
+                            <button class="product-btn secondary">Voir spécifications</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-card" data-category="access">
+                    <div class="product-image">
+                        <i class="fas fa-id-card fa-4x"></i>
+                    </div>
+                    <div class="product-info">
+                        <h3>Lecteurs RFID Avancés</h3>
+                        <p class="product-category">Contrôle d'accès</p>
+                        <p>Lecteurs de badges RFID pour contrôle d'accès rapide et sécurisé avec gestion centralisée.</p>
+                        <ul class="product-features">
+                            <li><i class="fas fa-check"></i> Multi-protocoles (125kHz/13.56MHz)</li>
+                            <li><i class="fas fa-check"></i> Installation facile</li>
+                            <li><i class="fas fa-check"></i> Compatible IP</li>
+                            <li><i class="fas fa-check"></i> Gestion des droits</li>
+                        </ul>
+                        <div class="product-actions">
+                            <button class="product-btn primary">Demander un devis</button>
+                            <button class="product-btn secondary">Voir spécifications</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Hardware -->
+                <div class="product-card" data-category="hardware">
+                    <div class="product-badge">NOUVEAU</div>
+                    <div class="product-image">
+                        <i class="fas fa-laptop fa-4x"></i>
+                    </div>
+                    <div class="product-info">
+                        <h3>Ordinateurs Professionnels</h3>
+                        <p class="product-category">Hardware</p>
+                        <p>PC de bureau et portables haute performance pour environnements professionnels exigeants.</p>
+                        <ul class="product-features">
+                            <li><i class="fas fa-check"></i> Processeurs Intel/AMD récents</li>
+                            <li><i class="fas fa-check"></i> Garantie constructeur 3 ans</li>
+                            <li><i class="fas fa-check"></i> Support technique premium</li>
+                            <li><i class="fas fa-check"></i> Configurations sur mesure</li>
+                        </ul>
+                        <div class="product-actions">
+                            <button class="product-btn primary">Voir configurations</button>
+                            <button class="product-btn secondary">Demander conseil</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-card" data-category="hardware">
+                    <div class="product-image">
+                        <i class="fas fa-credit-card fa-4x"></i>
+                    </div>
+                    <div class="product-info">
+                        <h3>Terminaux de Paiement TPE</h3>
+                        <p class="product-category">TPE</p>
+                        <p>Solutions de paiement électronique modernes et sécurisées pour tous les commerces.</p>
+                        <ul class="product-features">
+                            <li><i class="fas fa-check"></i> Sans contact NFC</li>
+                            <li><i class="fas fa-check"></i> Connectivité 4G/WiFi</li>
+                            <li><i class="fas fa-check"></i> Conformité PCI-DSS</li>
+                            <li><i class="fas fa-check"></i> Impression de reçus</li>
+                        </ul>
+                        <div class="product-actions">
+                            <button class="product-btn primary">Demander un devis</button>
+                            <button class="product-btn secondary">Voir spécifications</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-card" data-category="hardware">
+                    <div class="product-image">
+                        <i class="fas fa-print fa-4x"></i>
+                    </div>
+                    <div class="product-info">
+                        <h3>Imprimantes & Scanners Professionnels</h3>
+                        <p class="product-category">Périphériques</p>
+                        <p>Solutions d'impression et de numérisation professionnelles pour tous les besoins.</p>
+                        <ul class="product-features">
+                            <li><i class="fas fa-check"></i> Multifonctions</li>
+                            <li><i class="fas fa-check"></i> Réseau & WiFi</li>
+                            <li><i class="fas fa-check"></i> Gestion centralisée</li>
+                            <li><i class="fas fa-check"></i> Consommables disponibles</li>
+                        </ul>
+                        <div class="product-actions">
+                            <button class="product-btn primary">Voir modèles</button>
+                            <button class="product-btn secondary">Demander conseil</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- IoT & Robotique -->
+                <div class="product-card" data-category="iot">
+                    <div class="product-badge">INNOVANT</div>
+                    <div class="product-image">
+                        <i class="fas fa-wifi fa-4x"></i>
+                    </div>
+                    <div class="product-info">
+                        <h3>Capteurs IoT Intelligents</h3>
+                        <p class="product-category">Objets connectés</p>
+                        <p>Capteurs intelligents pour monitoring environnemental, industriel et bâtiment intelligent.</p>
+                        <ul class="product-features">
+                            <li><i class="fas fa-check"></i> Température & humidité</li>
+                            <li><i class="fas fa-check"></i> Détection de mouvement</li>
+                            <li><i class="fas fa-check"></i> Connectivité LoRa/WiFi</li>
+                            <li><i class="fas fa-check"></i> Autonomie 2+ ans</li>
+                        </ul>
+                        <div class="product-actions">
+                            <button class="product-btn primary">Demander un devis</button>
+                            <button class="product-btn secondary">Voir spécifications</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-card" data-category="iot">
+                    <div class="product-image">
+                        <i class="fas fa-plane fa-4x"></i>
+                    </div>
+                    <div class="product-info">
+                        <h3>Drones Professionnels</h3>
+                        <p class="product-category">Aérien</p>
+                        <p>Drones pour cartographie, surveillance, inspections techniques et agriculture de précision.</p>
+                        <ul class="product-features">
+                            <li><i class="fas fa-check"></i> Caméra 4K stabilisée</li>
+                            <li><i class="fas fa-check"></i> Vol autonome GPS</li>
+                            <li><i class="fas fa-check"></i> Autonomie 30+ min</li>
+                            <li><i class="fas fa-check"></i> Télémétrie temps réel</li>
+                        </ul>
+                        <div class="product-actions">
+                            <button class="product-btn primary">Voir modèles</button>
+                            <button class="product-btn secondary">Demander une démo</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-card" data-category="iot">
+                    <div class="product-image">
+                        <i class="fas fa-robot fa-4x"></i>
+                    </div>
+                    <div class="product-info">
+                        <h3>Solutions Robotiques Industrielles</h3>
+                        <p class="product-category">Automatisation</p>
+                        <p>Robots collaboratifs et systèmes d'automatisation industrielle pour l'optimisation des processus.</p>
+                        <ul class="product-features">
+                            <li><i class="fas fa-check"></i> Programmation intuitive</li>
+                            <li><i class="fas fa-check"></i> Sécurité intégrée</li>
+                            <li><i class="fas fa-check"></i> ROI optimisé</li>
+                            <li><i class="fas fa-check"></i> Maintenance prédictive</li>
+                        </ul>
+                        <div class="product-actions">
+                            <button class="product-btn primary">Demander une étude</button>
+                            <button class="product-btn secondary">Voir cas d'usage</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Réseau & Communication -->
+                <div class="product-card" data-category="reseau">
+                    <div class="product-image">
+                        <i class="fas fa-network-wired fa-4x"></i>
+                    </div>
+                    <div class="product-info">
+                        <h3>Équipements Réseau Professionnels</h3>
+                        <p class="product-category">Infrastructure</p>
+                        <p>Switches, routeurs et solutions réseau professionnelles pour entreprises et data centers.</p>
+                        <ul class="product-features">
+                            <li><i class="fas fa-check"></i> Gigabit & 10G</li>
+                            <li><i class="fas fa-check"></i> PoE+ intégré</li>
+                            <li><i class="fas fa-check"></i> Gestion cloud</li>
+                            <li><i class="fas fa-check"></i> Sécurité avancée</li>
+                        </ul>
+                        <div class="product-actions">
+                            <button class="product-btn primary">Voir catalogues</button>
+                            <button class="product-btn secondary">Demander conseil</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-card" data-category="surveillance">
+                    <div class="product-image">
+                        <i class="fas fa-shield-alt fa-4x"></i>
+                    </div>
+                    <div class="product-info">
+                        <h3>Systèmes d'Alarme Connectés</h3>
+                        <p class="product-category">Sécurité</p>
+                        <p>Solutions d'alarme intrusion connectées avec notifications en temps réel et monitoring 24/7.</p>
+                        <ul class="product-features">
+                            <li><i class="fas fa-check"></i> Sans fil & filaire</li>
+                            <li><i class="fas fa-check"></i> Application mobile</li>
+                            <li><i class="fas fa-check"></i> Multi-zones</li>
+                            <li><i class="fas fa-check"></i> Intégration caméras</li>
+                        </ul>
+                        <div class="product-actions">
+                            <button class="product-btn primary">Demander un devis</button>
+                            <button class="product-btn secondary">Voir spécifications</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-card" data-category="reseau">
+                    <div class="product-badge">ESSENTIEL</div>
+                    <div class="product-image">
+                        <i class="fas fa-server fa-4x"></i>
+                    </div>
+                    <div class="product-info">
+                        <h3>Solutions de Stockage NAS</h3>
+                        <p class="product-category">Stockage</p>
+                        <p>Systèmes de stockage en réseau sécurisés pour sauvegarde et partage de données d'entreprise.</p>
+                        <ul class="product-features">
+                            <li><i class="fas fa-check"></i> RAID 5/6/10</li>
+                            <li><i class="fas fa-check"></i> Accès distant sécurisé</li>
+                            <li><i class="fas fa-check"></i> Sauvegarde automatique</li>
+                            <li><i class="fas fa-check"></i> Évolutivité</li>
+                        </ul>
+                        <div class="product-actions">
+                            <button class="product-btn primary">Voir capacités</button>
+                            <button class="product-btn secondary">Demander conseil</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Associés -->
+    <section class="product-services">
+        <div class="container">
+            <h2 class="section-title">Services Associés aux Produits</h2>
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-cog"></i>
+                    </div>
+                    <h3>Installation Professionnelle</h3>
+                    <p>Installation et configuration sur site par nos techniciens certifiés</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-graduation-cap"></i>
+                    </div>
+                    <h3>Formation Utilisateur</h3>
+                    <p>Formation complète pour maîtriser vos nouveaux équipements</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-shield-alt"></i>
+                    </div>
+                    <h3>Maintenance & Support</h3>
+                    <p>Contrats de maintenance et support technique réactif</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-tools"></i>
+                    </div>
+                    <h3>Dépannage Urgent</h3>
+                    <p>Intervention rapide en cas de problème technique</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section">
+        <div class="container">
+            <h2>Besoin d'un conseil personnalisé ?</h2>
+            <p>Nos experts sont à votre disposition pour vous aider à choisir les solutions adaptées à vos besoins</p>
+            <div class="cta-buttons">
+                <a href="/contact" class="cta-button-secondary">Demander un devis</a>
+                <a href="/contact" class="cta-button">Contactez un expert</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>DIGITAL<span>SPACE</span></h3>
+                    <p>Innovation & Transformation Digitale</p>
+                    <p>La technologie au service de l'humain</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Contact</h4>
+                    <p><i class="fas fa-map-marker-alt"></i> Ouaga2000, Ouagadougou, Burkina Faso</p>
+                    <p><i class="fas fa-phone"></i> +226 76 45 10 70</p>
+                    <p><i class="fas fa-phone"></i> +226 63 78 95 99</p>
+                    <p><i class="fas fa-envelope"></i> contact@digispacebf.tech</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Liens rapides</h4>
+                    <ul>
+                        <li><a href="/">Accueil</a></li>
+                        <li><a href="/apropos">À propos</a></li>
+                        <li><a href="/services">Services</a></li>
+                        <li><a href="/secteurs">Secteurs</a></li>
+                        <li><a href="/spaceyaar">SpaceYaar</a></li>
+                        <li><a href="/produits">Produits</a></li>
+                        <li><a href="/contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Suivez-nous</h4>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-linkedin"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-whatsapp"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 DIGITAL SPACE SARL. Tous droits réservés.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="/main.js"></script>
+</body>
+</html>

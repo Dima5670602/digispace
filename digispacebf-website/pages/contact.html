@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact - DIGITAL SPACE</title>
+    <link rel="stylesheet" href="/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <h2>DIGITAL<span>SPACE</span></h2>
+            </div>
+            <div class="nav-toggle" id="navToggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="/">Accueil</a></li>
+                <li><a href="/apropos">À propos</a></li>
+                <li><a href="/services">Services</a></li>
+                <li><a href="/secteurs">Secteurs</a></li>
+                <li><a href="/spaceyaar">SpaceYaar</a></li>
+                <li><a href="/produits">Produits</a></li>
+                <li><a href="/contact" class="active">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <h1>Contactez-nous</h1>
+            <p>Nous sommes à votre écoute pour tous vos projets digitaux</p>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact-section">
+        <div class="container">
+            <div class="contact-wrapper">
+                <!-- Contact Info -->
+                <div class="contact-info">
+                    <h2>Nos Coordonnées</h2>
+                    <p>N'hésitez pas à nous contacter pour discuter de vos besoins en transformation digitale. Notre équipe d'experts est à votre disposition.</p>
+                    
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-map-marker-alt"></i>
+                        </div>
+                        <div>
+                            <h4>Adresse</h4>
+                            <p>Ouaga2000<br>Ouagadougou, Burkina Faso 🇧🇫</p>
+                        </div>
+                    </div>
+
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-phone"></i>
+                        </div>
+                        <div>
+                            <h4>Téléphone</h4>
+                            <p>+226 76 45 10 70<br>+226 63 78 95 99</p>
+                        </div>
+                    </div>
+
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-envelope"></i>
+                        </div>
+                        <div>
+                            <h4>Email</h4>
+                            <p>contact@digispacebf.tech<br>commercial@digispacebf.tech</p>
+                        </div>
+                    </div>
+
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-globe"></i>
+                        </div>
+                        <div>
+                            <h4>Site Web</h4>
+                            <p>www.digispacebf.tech</p>
+                        </div>
+                    </div>
+
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-clock"></i>
+                        </div>
+                        <div>
+                            <h4>Horaires d'ouverture</h4>
+                            <p>Lun - Ven: 8h00 - 18h00<br>Sam: 9h00 - 13h00</p>
+                        </div>
+                    </div>
+
+                    <div class="contact-social">
+                        <h4>Suivez-nous sur les réseaux</h4>
+                        <div class="social-links">
+                            <a href="#" class="social-link facebook">
+                                <i class="fab fa-facebook"></i>
+                            </a>
+                            <a href="#" class="social-link twitter">
+                                <i class="fab fa-twitter"></i>
+                            </a>
+                            <a href="#" class="social-link linkedin">
+                                <i class="fab fa-linkedin"></i>
+                            </a>
+                            <a href="#" class="social-link instagram">
+                                <i class="fab fa-instagram"></i>
+                            </a>
+                            <a href="#" class="social-link whatsapp">
+                                <i class="fab fa-whatsapp"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Contact Form -->
+                <div class="contact-form-wrapper">
+                    <h2>Envoyez-nous un message</h2>
+                    <p>Remplissez le formulaire ci-dessous et nous vous recontacterons dans les plus brefs délais.</p>
+                    
+                    <form id="contactForm" class="contact-form">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="nom">Nom complet *</label>
+                                <input type="text" id="nom" name="nom" required placeholder="Votre nom complet">
+                            </div>
+
+                            <div class="form-group">
+                                <label for="entreprise">Entreprise</label>
+                                <input type="text" id="entreprise" name="entreprise" placeholder="Nom de votre entreprise">
+                            </div>
+                        </div>
+
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="email">Email *</label>
+                                <input type="email" id="email" name="email" required placeholder="votre@email.com">
+                            </div>
+
+                            <div class="form-group">
+                                <label for="telephone">Téléphone *</label>
+                                <input type="tel" id="telephone" name="telephone" required placeholder="+226 XX XX XX XX">
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="sujet">Sujet de votre demande *</label>
+                            <select id="sujet" name="sujet" required>
+                                <option value="">Sélectionnez un sujet</option>
+                                <option value="devis">Demande de devis</option>
+                                <option value="info">Demande d'information</option>
+                                <option value="support">Support technique</option>
+                                <option value="partenariat">Partenariat</option>
+                                <option value="recrutement">Recrutement</option>
+                                <option value="autre">Autre</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="service">Service concerné</label>
+                            <select id="service" name="service">
+                                <option value="">Sélectionnez un service</option>
+                                <option value="architech">ARTCHI-/TECH</option>
+                                <option value="solutions">SOLU-/TIONS</option>
+                                <option value="expertise">EXPER-/TISE</option>
+                                <option value="emarketing">E-MARK-/COM</option>
+                                <option value="epublicite">E-PUBLI-/CITE</option>
+                                <option value="spaceyaar">SpaceYaar</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="message">Message *</label>
+                            <textarea id="message" name="message" rows="6" required placeholder="Décrivez votre projet, vos besoins ou votre demande en détail..."></textarea>
+                        </div>
+
+                        <div class="form-submit">
+                            <button type="submit" class="submit-btn">
+                                <span>Envoyer le message</span>
+                                <i class="fas fa-paper-plane"></i>
+                            </button>
+                            <p class="form-note">* Champs obligatoires</p>
+                        </div>
+                    </form>
+
+                    <div id="formMessage" class="form-message"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Additional Contact Methods -->
+    <section class="contact-methods">
+        <div class="container">
+            <h2 class="section-title">Autres Moyens de Nous Contacter</h2>
+            <div class="methods-grid">
+                <div class="method-card">
+                    <div class="method-icon">
+                        <i class="fas fa-calendar-check"></i>
+                    </div>
+                    <h3>Rendez-vous en ligne</h3>
+                    <p>Planifiez une réunion avec nos experts à votre convenance</p>
+                    <button class="method-btn">Prendre rendez-vous</button>
+                </div>
+                
+                <div class="method-card">
+                    <div class="method-icon">
+                        <i class="fas fa-comments"></i>
+                    </div>
+                    <h3>Chat en direct</h3>
+                    <p>Discutez en direct avec notre équipe de support</p>
+                    <button class="method-btn">Ouvrir le chat</button>
+                </div>
+                
+                <div class="method-card">
+                    <div class="method-icon">
+                        <i class="fas fa-file-invoice"></i>
+                    </div>
+                    <h3>Demande de devis rapide</h3>
+                    <p>Obtenez un devis personnalisé pour votre projet</p>
+                    <button class="method-btn">Demander un devis</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Map Section -->
+    <section class="map-section">
+        <div class="container">
+            <h2>Notre Localisation</h2>
+            <div class="map-placeholder">
+                <div class="map-content">
+                    <i class="fas fa-map-marked-alt fa-5x"></i>
+                    <h3>Ouaga2000, Ouagadougou</h3>
+                    <p>Burkina Faso</p>
+                    <div class="map-actions">
+                        <button class="map-btn">
+                            <i class="fas fa-directions"></i>
+                            Itinéraire
+                        </button>
+                        <button class="map-btn">
+                            <i class="fas fa-map"></i>
+                            Voir sur la carte
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="contact-faq">
+        <div class="container">
+            <h2 class="section-title">Questions Fréquentes</h2>
+            <div class="faq-grid">
+                <div class="faq-item">
+                    <h4>Quels sont vos délais de réponse ?</h4>
+                    <p>Nous nous engageons à répondre à toutes les demandes dans un délai maximum de 24 heures ouvrées.</p>
+                </div>
+                <div class="faq-item">
+                    <h4>Proposez-vous des consultations gratuites ?</h4>
+                    <p>Oui, nous offrons une première consultation gratuite pour analyser vos besoins et vous proposer les meilleures solutions.</p>
+                </div>
+                <div class="faq-item">
+                    <h4>Intervenez-vous dans tout le Burkina Faso ?</h4>
+                    <p>Absolument ! Nous intervenons dans toutes les régions du Burkina Faso et même dans les pays limitrophes.</p>
+                </div>
+                <div class="faq-item">
+                    <h4>Quelles sont vos méthodes de paiement ?</h4>
+                    <p>Nous acceptons les virements bancaires, les paiements mobiles et les chèques pour les entreprises.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section">
+        <div class="container">
+            <h2>Prêt à démarrer votre projet ?</h2>
+            <p>Contactez-nous dès aujourd'hui pour une consultation gratuite et sans engagement</p>
+            <div class="cta-buttons">
+                <a href="tel:+22676451070" class="cta-button-secondary">
+                    <i class="fas fa-phone"></i>
+                    Nous appeler
+                </a>
+                <a href="mailto:contact@digispacebf.tech" class="cta-button">
+                    <i class="fas fa-envelope"></i>
+                    Envoyer un email
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>DIGITAL<span>SPACE</span></h3>
+                    <p>Innovation & Transformation Digitale</p>
+                    <p>La technologie au service de l'humain</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Contact</h4>
+                    <p><i class="fas fa-map-marker-alt"></i> Ouaga2000, Ouagadougou, Burkina Faso</p>
+                    <p><i class="fas fa-phone"></i> +226 76 45 10 70</p>
+                    <p><i class="fas fa-phone"></i> +226 63 78 95 99</p>
+                    <p><i class="fas fa-envelope"></i> contact@digispacebf.tech</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Liens rapides</h4>
+                    <ul>
+                        <li><a href="/">Accueil</a></li>
+                        <li><a href="/apropos">À propos</a></li>
+                        <li><a href="/services">Services</a></li>
+                        <li><a href="/secteurs">Secteurs</a></li>
+                        <li><a href="/spaceyaar">SpaceYaar</a></li>
+                        <li><a href="/produits">Produits</a></li>
+                        <li><a href="/contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Suivez-nous</h4>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-linkedin"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-whatsapp"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 DIGITAL SPACE SARL. Tous droits réservés.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="/main.js"></script>
+    <script src="/contact.js"></script>
+</body>
+</html>
